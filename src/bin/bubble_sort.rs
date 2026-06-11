@@ -12,6 +12,10 @@ use std::{
 /// # Returns
 /// * `Ok(Vec<i32>)` containing the parsed integers.
 /// * `Err(...)` if input reading or integer parsing fails.
+/// # Note
+/// * Uses the `?` operator for error propagation.
+///  If an operation fails,
+///  the error is automatically returned to the caller.
 fn get_int_list(prompt: &str) -> Result<Vec<i32>, Box<dyn Error>> {
     let mut input = String::new();
 
